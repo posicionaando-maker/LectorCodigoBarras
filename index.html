@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Lector de Códigos de Barras - PWA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4CAF50">
+</head>
+<body>
+    <div class="container">
+        <h1>📦 Lector de Códigos</h1>
+        
+        <div class="scanner-box">
+            <video id="video" autoplay playsinline></video>
+            <canvas id="canvas" style="display: none;"></canvas>
+            <button id="btnScan">🔍 Escanear Producto</button>
+        </div>
+
+        <div class="result-box">
+            <h3>Último escaneo:</h3>
+            <div id="lastScan" class="last-scan">-</div>
+        </div>
+
+        <div class="products-box">
+            <h3>📋 Productos escaneados:</h3>
+            <button id="btnExport" class="btn-small">📄 Exportar JSON</button>
+            <button id="btnClear" class="btn-small btn-danger">🗑️ Limpiar todo</button>
+            <ul id="productList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
